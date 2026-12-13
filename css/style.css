@@ -1,0 +1,20 @@
+
+:root {
+  --bg: #101326;
+  --panel: #191e36;
+  --primary: #00c896;
+  --text: #ffffff;
+  --muted: #a5acc4;
+  --border: #303653;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
