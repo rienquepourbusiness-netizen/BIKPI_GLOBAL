@@ -12,7 +12,7 @@
 </head>
 
 <body>
-
+<script src="js/app.js"></script>
   <header>
     <h1>BIKPI GLOBAL</h1>
     <p>Tout un monde. Une seule plateforme.</p>
