@@ -1,4 +1,10 @@
-
 document.addEventListener("DOMContentLoaded", function () {
-  console.log("BIKPI GLOBAL est prêt !");
+
+  const bouton = document.getElementById("discoverBtn");
+  const message = document.getElementById("message");
+
+  bouton.addEventListener("click", function () {
+    message.textContent = "Bienvenue dans BIKPI GLOBAL ! Ton avenir commence ici.";
+  });
+
 });
