@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101326">
+
+  <title>BIKPI GLOBAL</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>BIKPI GLOBAL</h1>
+    <p>Tout un monde. Une seule plateforme.</p>
+  </header>
+
+  <main>
+    <h2>Bienvenue sur BIKPI GLOBAL</h2>
+
+    <p>
+      Apprendre. Créer. Automatiser.
+      Entreprendre. Progresser.
+    </p>
+
+    <button>Découvrir BIKPI</button>
+  </main>
+
+</body>
+</html>
