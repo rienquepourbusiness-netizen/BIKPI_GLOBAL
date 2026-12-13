@@ -26,7 +26,8 @@
       Entreprendre. Progresser.
     </p>
 
-    <button>Découvrir BIKPI</button>
+    <button id="discoverBtn">Découvrir BIKPI</button>
+<p id="message"></p>
   </main>
 
 </body>
